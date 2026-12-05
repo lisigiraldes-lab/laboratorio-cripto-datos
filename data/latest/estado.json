@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-04T10:15:46.732267+00:00",
+  "inicio": "2026-12-05T10:00:35.615397+00:00",
   "fuentes": {
     "coingecko_markets": "ok",
     "binance_exchangeinfo": "https://data-api.binance.vision",
@@ -16,8 +16,8 @@
     "RWUSD",
     "U"
   ],
-  "ultimo_cierre": "2026-12-03",
-  "fin": "2026-12-04T10:16:28.979941+00:00",
+  "ultimo_cierre": "2026-12-04",
+  "fin": "2026-12-05T10:01:18.139619+00:00",
   "monedas_universo": 58,
   "monedas_con_cierres": 46
 }
