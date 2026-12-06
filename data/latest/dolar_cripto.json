@@ -1,171 +1,171 @@
 {
   "ripio": {
-    "ask": 1781.17,
-    "totalAsk": 1781.17,
-    "bid": 1742.99,
-    "totalBid": 1734.275,
-    "time": 1796464877
+    "ask": 1795.14,
+    "totalAsk": 1795.14,
+    "bid": 1747.48,
+    "totalBid": 1738.7426,
+    "time": 1796551162
   },
   "ripioexchange": {
-    "ask": 1761,
-    "totalAsk": 1769.805,
-    "bid": 1760.7,
-    "totalBid": 1751.8965,
-    "time": 1796464877
+    "ask": 1774,
+    "totalAsk": 1782.87,
+    "bid": 1765.2,
+    "totalBid": 1756.374,
+    "time": 1796551162
   },
   "satoshitango": {
-    "ask": 1783.8699,
-    "totalAsk": 1792.7893,
-    "bid": 1751.995,
-    "totalBid": 1743.235,
-    "time": 1796464817
+    "ask": 1798.1421,
+    "totalAsk": 1807.1328,
+    "bid": 1766.0121,
+    "totalBid": 1757.182,
+    "time": 1796551164
   },
   "universalcoins": {
     "ask": 1820,
     "totalAsk": 1824.55,
     "bid": 1680,
     "totalBid": 1675.8,
-    "time": 1796464819
+    "time": 1796551165
   },
   "decrypto": {
     "ask": 1769.52,
     "totalAsk": 1775.7133,
     "bid": 1725.72,
     "totalBid": 1719.68,
-    "time": 1796464874
+    "time": 1796551154
   },
   "letsbit": {
-    "ask": 1765.6408,
-    "totalAsk": 1765.6408,
-    "bid": 1736.5075,
-    "totalBid": 1736.5075,
-    "time": 1796464837
+    "ask": 1778.0931,
+    "totalAsk": 1778.0931,
+    "bid": 1748.7437,
+    "totalBid": 1748.7437,
+    "time": 1796551177
   },
   "binancep2p": {
-    "ask": 1769.99,
-    "totalAsk": 1769.99,
-    "bid": 1755.37,
-    "totalBid": 1755.37,
-    "time": 1796464825
+    "ask": 1777.79,
+    "totalAsk": 1777.79,
+    "bid": 1763,
+    "totalBid": 1763,
+    "time": 1796551148
   },
   "fiwind": {
-    "ask": 1765,
-    "totalAsk": 1765,
-    "bid": 1738,
-    "totalBid": 1738,
-    "time": 1796464872
+    "ask": 1775,
+    "totalAsk": 1775,
+    "bid": 1750,
+    "totalBid": 1750,
+    "time": 1796551153
   },
   "lemoncash": {
-    "ask": 1783.0472,
-    "totalAsk": 1791.9624,
-    "bid": 1708.1293,
-    "totalBid": 1699.5886,
-    "time": 1796464873
+    "ask": 1788.6879,
+    "totalAsk": 1797.6314,
+    "bid": 1713.7429,
+    "totalBid": 1705.1742,
+    "time": 1796551155
   },
   "okexp2p": {
-    "ask": 1760,
-    "totalAsk": 1760,
-    "bid": 1746.5,
-    "totalBid": 1746.5,
-    "time": 1796464826
+    "ask": 1776.7,
+    "totalAsk": 1776.7,
+    "bid": 1758.26,
+    "totalBid": 1758.26,
+    "time": 1796551144
   },
   "vitawallet": {
-    "ask": 1776.2089,
-    "totalAsk": 1776.2089,
-    "bid": 1732.1334,
-    "totalBid": 1732.1334,
-    "time": 1796464818
+    "ask": 1791.1226,
+    "totalAsk": 1791.1226,
+    "bid": 1746.6771,
+    "totalBid": 1746.6771,
+    "time": 1796551165
   },
   "belo": {
-    "ask": 1757,
-    "totalAsk": 1757,
-    "bid": 1737,
-    "totalBid": 1737,
-    "time": 1796464868
+    "ask": 1775,
+    "totalAsk": 1775,
+    "bid": 1750,
+    "totalBid": 1750,
+    "time": 1796551148
   },
   "huobip2p": {
     "ask": 0,
     "totalAsk": 0,
     "bid": 1330,
     "totalBid": 1330,
-    "time": 1796447103
+    "time": 1796551148
   },
   "tiendacrypto": {
-    "ask": 1767.813,
-    "totalAsk": 1767.813,
-    "bid": 1725.806,
-    "totalBid": 1725.806,
-    "time": 1796464817
+    "ask": 1776.565,
+    "totalAsk": 1776.565,
+    "bid": 1732.807,
+    "totalBid": 1732.807,
+    "time": 1796551163
   },
   "bybitp2p": {
-    "ask": 1760,
-    "totalAsk": 1760,
-    "bid": 1754,
-    "totalBid": 1754,
-    "time": 1796464858
+    "ask": 1770.67,
+    "totalAsk": 1770.67,
+    "bid": 1774,
+    "totalBid": 1774,
+    "time": 1796551168
   },
   "kucoinp2p": {
-    "ask": 1788.86,
-    "totalAsk": 1788.86,
-    "bid": 1737.01,
-    "totalBid": 1737.01,
-    "time": 1796464830
+    "ask": 1782.99,
+    "totalAsk": 1782.99,
+    "bid": 1737.25,
+    "totalBid": 1737.25,
+    "time": 1796551140
   },
   "saldo": {
-    "ask": 1760.1072,
-    "totalAsk": 1760.1072,
-    "bid": 1711.8751,
-    "totalBid": 1711.8751,
-    "time": 1796464818
+    "ask": 1771.296,
+    "totalAsk": 1771.296,
+    "bid": 1727.8956,
+    "totalBid": 1727.8956,
+    "time": 1796551164
   },
   "astropay": {
-    "ask": 1794.7149,
-    "totalAsk": 1794.7149,
-    "bid": 1720.1342,
-    "totalBid": 1720.1342,
-    "time": 1796464869
+    "ask": 1795.5237,
+    "totalAsk": 1795.5237,
+    "bid": 1720.9038,
+    "totalBid": 1720.9038,
+    "time": 1796551149
   },
   "bitgetp2p": {
-    "ask": 1778,
-    "totalAsk": 1778,
-    "bid": 1754,
-    "totalBid": 1754,
-    "time": 1796464867
+    "ask": 1779.8,
+    "totalAsk": 1779.8,
+    "bid": 1759.05,
+    "totalBid": 1759.05,
+    "time": 1796551167
   },
   "bybit": {
-    "ask": 1771.1,
-    "totalAsk": 1771.1,
-    "bid": 1765.1,
-    "totalBid": 1765.1,
-    "time": 1796464864
+    "ask": 1772.5,
+    "totalAsk": 1772.5,
+    "bid": 1766.3,
+    "totalBid": 1766.3,
+    "time": 1796551129
   },
   "binance": {
-    "ask": 1774.3,
-    "totalAsk": 1775.6307,
-    "bid": 1773.2,
-    "totalBid": 1754.1514,
-    "time": 1796464741
+    "ask": 1773.6,
+    "totalAsk": 1774.9302,
+    "bid": 1773.4,
+    "totalBid": 1754.3493,
+    "time": 1796551081
   },
   "eldoradop2p": {
-    "ask": 1790,
-    "totalAsk": 1822.22,
-    "bid": 1725,
-    "totalBid": 1693.95,
-    "time": 1796464868
+    "ask": 1855,
+    "totalAsk": 1888.39,
+    "bid": 1735.6,
+    "totalBid": 1704.3592,
+    "time": 1796551151
   },
   "bingxp2p": {
-    "ask": 1768.5,
-    "totalAsk": 1768.5,
-    "bid": 1746.9,
-    "totalBid": 1746.9,
-    "time": 1796464870
+    "ask": 1776.57,
+    "totalAsk": 1776.57,
+    "bid": 1759.12,
+    "totalBid": 1759.12,
+    "time": 1796551150
   },
   "bitsoalpha": {
-    "ask": 1759.24,
-    "totalAsk": 1769.7954,
-    "bid": 1753.44,
-    "totalBid": 1742.9194,
-    "time": 1796464873
+    "ask": 1769.41,
+    "totalAsk": 1780.0265,
+    "bid": 1768.19,
+    "totalBid": 1757.5809,
+    "time": 1796551155
   },
   "lemoncashp2p": {
     "ask": 1724,
@@ -175,66 +175,66 @@
     "time": 1796209610
   },
   "cocoscrypto": {
-    "ask": 1765.0009,
-    "totalAsk": 1765.0009,
-    "bid": 1739.9969,
-    "totalBid": 1739.9969,
-    "time": 1796464871
+    "ask": 1775.0089,
+    "totalAsk": 1775.0089,
+    "bid": 1749.9989,
+    "totalBid": 1749.9989,
+    "time": 1796551152
   },
   "cryptomktpro": {
-    "ask": 1779.6,
-    "totalAsk": 1788.32,
-    "bid": 1756.34,
-    "totalBid": 1747.7339,
-    "time": 1796464820
+    "ask": 1778.34,
+    "totalAsk": 1787.0539,
+    "bid": 1764.88,
+    "totalBid": 1756.2321,
+    "time": 1796551166
   },
   "takenos": {
-    "ask": 1778.4169,
-    "totalAsk": 1796.201,
-    "bid": 1725.81,
-    "totalBid": 1725.81,
-    "time": 1796464817
+    "ask": 1787.2294,
+    "totalAsk": 1805.1017,
+    "bid": 1732.81,
+    "totalBid": 1732.81,
+    "time": 1796551163
   },
   "wallbit": {
-    "ask": 1769.39,
-    "totalAsk": 1804.7778,
-    "bid": 1721.08,
-    "totalBid": 1721.08,
-    "time": 1796464819
+    "ask": 1783.18,
+    "totalAsk": 1818.8436,
+    "bid": 1730.73,
+    "totalBid": 1730.73,
+    "time": 1796551166
   },
   "mexcp2p": {
-    "ask": 1791,
-    "totalAsk": 1791,
-    "bid": 1750,
-    "totalBid": 1750,
-    "time": 1796464832
+    "ask": 1784,
+    "totalAsk": 1784,
+    "bid": 1750.5,
+    "totalBid": 1750.5,
+    "time": 1796551177
   },
   "weexp2p": {
-    "ask": 1791,
-    "totalAsk": 1791,
+    "ask": 1784,
+    "totalAsk": 1784,
     "bid": 0,
     "totalBid": 0,
-    "time": 1796464854
+    "time": 1796551166
   },
   "mexc": {
     "ask": 1726.2213,
     "totalAsk": 1801.8892,
     "bid": 1721.1704,
     "totalBid": 1719.7935,
-    "time": 1796464874
+    "time": 1796551157
   },
   "peanut": {
-    "ask": 1778.42,
-    "totalAsk": 1778.42,
-    "bid": 1715.45,
-    "totalBid": 1715.45,
-    "time": 1796464876
+    "ask": 1787.22,
+    "totalAsk": 1787.22,
+    "bid": 1722.41,
+    "totalBid": 1722.41,
+    "time": 1796551159
   },
   "nexo": {
-    "ask": 1767.9899,
-    "totalAsk": 1773.2938,
-    "bid": 1747.232,
-    "totalBid": 1741.9903,
-    "time": 1796464874
+    "ask": 1771.1207,
+    "totalAsk": 1776.434,
+    "bid": 1752.0774,
+    "totalBid": 1746.8211,
+    "time": 1796551156
   }
 }
