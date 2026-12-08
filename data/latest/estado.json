@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-07T10:27:33.698218+00:00",
+  "inicio": "2026-12-08T10:18:01.575990+00:00",
   "fuentes": {
     "coingecko_markets": "ok",
     "binance_exchangeinfo": "https://data-api.binance.vision",
@@ -13,11 +13,10 @@
     "funding binance: HTTP Error 451: "
   ],
   "excluidas_stablecoin": [
-    "RWUSD",
     "U"
   ],
-  "ultimo_cierre": "2026-12-06",
-  "fin": "2026-12-07T10:28:14.471297+00:00",
-  "monedas_universo": 58,
-  "monedas_con_cierres": 48
+  "ultimo_cierre": "2026-12-07",
+  "fin": "2026-12-08T10:18:51.434810+00:00",
+  "monedas_universo": 59,
+  "monedas_con_cierres": 46
 }
