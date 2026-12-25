@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-24T16:26:50.589471+00:00",
+  "inicio": "2026-12-25T16:31:27.489063+00:00",
   "fuentes": {
     "coingecko_markets": "ok",
     "binance_exchangeinfo": "https://data-api.binance.vision",
@@ -15,8 +15,8 @@
   "excluidas_stablecoin": [
     "U"
   ],
-  "ultimo_cierre": "2026-12-23",
-  "fin": "2026-12-24T16:27:29.617800+00:00",
+  "ultimo_cierre": "2026-12-24",
+  "fin": "2026-12-25T16:32:15.933120+00:00",
   "monedas_universo": 59,
   "monedas_con_cierres": 43
 }
