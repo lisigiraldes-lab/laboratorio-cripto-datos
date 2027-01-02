@@ -2,7 +2,7 @@
   "skill": {
     "name": "backtesting-trading-strategies",
     "source": "/tmp/escaneo/backtesting-trading-strategies",
-    "scanned_at": "2026-12-26T18:42:09.430494+00:00"
+    "scanned_at": "2027-01-02T19:26:58.820280+00:00"
   },
   "risk_assessment": {
     "score": 44,
@@ -176,7 +176,7 @@
   "issues": [
     {
       "id": "LP1",
-      "finding_id": "finding-7003755c6cd04c5eaada82d306c5e5a1",
+      "finding_id": "finding-aa427b6a46f643bc8bd7c53a2cb2516a",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'file_write' detected in scripts/backtest.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -207,7 +207,7 @@
     },
     {
       "id": "LP1",
-      "finding_id": "finding-db624a2b9e6442b3b27996008664636d",
+      "finding_id": "finding-866bccca201041d888845b348769a62a",
       "category": "MCP Least Privilege",
       "pattern": "Code capability 'network' detected in scripts/fetch_data.py but not covered by declared permissions.",
       "severity": "HIGH",
@@ -238,7 +238,7 @@
     },
     {
       "id": "E1",
-      "finding_id": "finding-979673f8f3624c28ae31f041ca4cb536",
+      "finding_id": "finding-ed30d1e446c6479893373eee07f46410",
       "category": "Data Exfiltration",
       "pattern": "External Transmission",
       "severity": "MEDIUM",
